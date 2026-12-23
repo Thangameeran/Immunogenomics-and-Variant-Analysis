@@ -1,0 +1,2 @@
+samples,variants,variants_passing,tested,fdr_below_0_05,synthetic
+80,8,6,6,1,True

@@ -1,0 +1,9 @@
+variant_id,call_rate,maf,passed,called,alt_alleles,ref_alleles,alt_frequency,carriers,gene,annotation
+VAR_01,1.0,0.425,True,80,68,92,0.425,46,GENE_01,synthetic_example
+VAR_02,1.0,0.26875,True,80,43,117,0.26875,38,GENE_02,synthetic_example
+VAR_03,0.9875,0.3291139240506329,True,79,52,106,0.3291139240506329,41,GENE_03,synthetic_example
+VAR_04,1.0,0.24375,True,80,39,121,0.24375,35,GENE_04,synthetic_example
+VAR_05,1.0,0.35,True,80,56,104,0.35,47,GENE_05,synthetic_example
+VAR_06,1.0,0.325,True,80,52,108,0.325,43,GENE_06,synthetic_example
+VAR_07,1.0,0.0,False,80,0,160,0.0,0,GENE_07,synthetic_example
+VAR_08,0.6125,0.37755102040816324,False,49,37,61,0.37755102040816324,30,GENE_08,synthetic_example
